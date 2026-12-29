@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ermia Koosha
 
-<!--
-**ermiakoosha/ermiakoosha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Marketer in the Toronto area. Brand strategy, video, websites and AI tools for marketing teams.
 
-Here are some ideas to get you started:
+### Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI content team:** 24 agents research, write, design and fact-check social posts. Nothing is published until a person approves it.
+- **Brand launch:** positioning, product names, packaging, print and website for a new dental tools brand.
+- **Short films:** social videos for a dental clinic, each built around one fact worth knowing.
+
+You can see all of it, in English or Farsi, at **[ermia-koosha.pages.dev](https://ermia-koosha.pages.dev/)**.
+
+### Tools
+
+Premiere Pro, After Effects, Photoshop, Illustrator, Blender, Cinema 4D, HTML, CSS, JavaScript, Python
+
+### Contact
+
+ermiakoosha@gmail.com
